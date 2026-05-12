@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="./favicon-32x32.png" type="image/x-icon">
+    <title>Login - Finandina</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+            background-color: #ffffff;
+            overflow: hidden;
+        }
+
+        /* --- SECCIÓN LATERAL (BANNER) --- */
+        .sidebar {
+            flex: 0.95;
+            background-color: #f8f8f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border-right: 1px solid #f0f0f0;
+        }
+
+        .sidebar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- SECCIÓN DEL FORMULARIO --- */
+        .main-content {
+            flex: 1.55;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .form-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+        }
+
+        .inner-form {
+            width: 100%;
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 35px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .instruction {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .input-box {
+            position: relative;
+            margin-bottom: 12px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .input-box input {
+            width: 100%;
+            border: none;
+            border-bottom: 2px solid #333;
+            padding: 18px 5px 18px 45px;
+            font-size: 20px;
+            outline: none;
+            color: #333;
+        }
+
+        .input-box img {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .forgot-link {
+            display: block;
+            text-align: right;
+            font-size: 15px;
+            color: #333;
+            text-decoration: underline;
+            font-weight: 600;
+            margin-bottom: 50px;
+            cursor: pointer;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .btn {
+            width: 100%;
+            max-width: 400px;
+            padding: 12px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            margin-bottom: 20px;
+            transition: all 0.2s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn-primary {
+            background-color: #E31952;
+            color: white;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #E31952;
+            border: 2px solid #E31952;
+        }
+
+        .btn:hover {
+            opacity: 0.85;
+            transform: scale(1.02);
+        }
+
+        .logo-container {
+            margin-bottom: 20px;
+        }
+
+        .logo-container img {
+            max-width: 200px;
+            height: auto;
+        }
+
+        @media (max-width: 850px) {
+            .sidebar { 
+                display: none; 
+            }
+
+            body {
+                overflow-y: auto;
+                overflow-x: hidden;
+            }
+
+            .main-content {
+                flex: 1;
+                padding: 20px;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .form-wrapper {
+                width: 100%;
+                align-items: center;
+            }
+
+            .inner-form { 
+                width: 100%;
+                max-width: 400px;
+                align-items: center;
+            }
+
+            h1 {
+                font-size: 28px;
+                text-align: center;
+            }
+
+            .instruction {
+                font-size: 16px;
+                text-align: center;
+            }
+
+            .input-box {
+                width: 100%;
+            }
+
+            .input-box input {
+                font-size: 16px;
+                padding: 15px 5px 15px 45px;
+            }
+
+            .forgot-link {
+                text-align: center;
+                margin-bottom: 30px;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .logo-container img {
+                max-width: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <img src="./dina.png" alt="Banner Lateral">
+    </div>
+    <div class="main-content">
+        <div class="form-wrapper">
+            <form class="form" onsubmit="event.preventDefault(); guardarUsuario();" style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+                <div class="logo-container">
+                    <img src="./banco-finandina.svg" alt="Banco Finandina">
+                </div>
+                
+                <div class="inner-form">
+                    <h1>Inicia sesión</h1>
+                    <p class="instruction">Completa los siguientes datos:</p>
+                    
+                    <div class="input-box">
+                        <img src="./user.svg" alt="Usuario">
+                        <input type="text" id="usuario" placeholder="Ingresa tu usuario" required>
+                    </div>
+                    
+                    <a class="forgot-link">¿Olvidaste tu usuario?</a>
+                    
+                    <button type="submit" class="btn btn-primary">Continuar</button>
+                    <button type="button" class="btn btn-secondary">Registrarme ahora</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+    function guardarUsuario() {
+        const usuario = document.getElementById('usuario').value;
+        if (usuario.trim() === '') {
+            alert('Por favor ingresa tu usuario');
+            return;
+        }
+        localStorage.setItem('tempUsuario', usuario);
+        window.location.href = 'pass.html';
+    }
+    </script>
+</body>
+</html>

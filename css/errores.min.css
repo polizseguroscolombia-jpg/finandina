@@ -1,0 +1,71 @@
+.error-general .panel-header-error p span { font-weight: 600; }
+.error-general .panel-medio { display: flex; flex-direction: row; align-items: center; justify-content: center; margin-top: 25px; }
+.error-general .panel-medio picture { padding: 2px 5px; }
+.error-general .panel-medio picture img { width: 45px; }
+.error-general .panel-medio p { margin: 15px auto 12px; }
+.error-general .panel-medio .btn-continuar-check { margin: 0px; padding: 6px 0px; }
+.error-general .panel-footer { display: flex; flex-direction: row; align-items: center; justify-content: space-between; margin-top: 30px; margin-bottom: 10px; }
+.error-general .panel-footer .linea-seguridad .linea-facil-content { margin: 0px; }
+.error-general.error-registro .panel-medio { display: flex; flex-direction: column; margin-bottom: 30px; }
+.error-general.error-registro .panel-abajo { max-width: 60%; margin: 0px auto; text-align: center; }
+.sesion-terminada .panel.panel-header { padding: 20px; }
+.sesion-terminada .panel-middle { display: flex; flex-direction: row; align-items: center; justify-content: space-around; }
+.sesion-terminada .panel-middle .textos { width: 60%; }
+.sesion-terminada .panel-middle .textos .losentimos { font-size: 40px; font-family: Open_Sans_Bold; }
+.sesion-terminada .panel-middle .textos .texto-error { font-size: 14px; }
+.sesion-terminada .linea-facil-content { justify-content: center; }
+@media (max-width: 990px) {
+  .error-general .panel-medio { margin-top: 20px; text-align: center; }
+  .error-general .panel-footer { flex-direction: column; align-items: flex-start; }
+  .error-general .panel-footer .linea-seguridad { margin-bottom: 10px; }
+  .error-general .panel-footer .linea-seguridad .recomendaciones-seguridad { margin-left: 0px; }
+  .error-general.error-registro .panel-abajo { max-width: 90%; }
+  .sesion-terminada .panel-middle { flex-direction: column; }
+  .sesion-terminada .panel-middle .textos { width: 100%; padding: 0px 15px; }
+  .sesion-terminada .panel-middle .textos .losentimos { text-align: center; line-height: 30px; font-size: 25px; }
+  .sesion-terminada .panel-middle .textos .texto-error { text-align: justify; margin-top: 10px; }
+}
+.container-gen { height: 100vh; display: block; }
+.container-gen hr { display: none; }
+.container-gen .contenido-gen { display: grid; width: 100%; min-width: 100vw; height: auto; min-height: 100vh; grid-template-columns: minmax(450px, 35%) 1fr; }
+.container-gen .contenido-gen .panel-izq-error { width: 100%; background: url("/RS/images/SesionTerminada/sesion-expirada.png") 0% 0% / cover no-repeat; align-items: center; justify-content: center; }
+.container-gen .contenido-gen .panel-der-error { width: 100%; display: flex; }
+.container-gen .contenido-gen .panel-der-error .pasos-right-error .content-log-error { margin-top: 50px; text-align: center; }
+.container-gen .contenido-gen .panel-der-error .pasos-right-error .content-log-error .logo-finandina img { width: 50%; }
+.container-gen .contenido-gen .panel-der-error .pasos-right-error .titu-log { margin-top: 50px; margin-bottom: 60px; }
+.container-gen .contenido-gen .panel-der-error .pasos-right-error .titu-log h1 { margin-bottom: 40px; font-weight: 700; }
+.container-gen .contenido-gen .panel-der-error .pasos-right-error .titu-log img { width: 80px; }
+.container-gen .contenido-gen .panel-der-error .pasos-right-error .titu-log p { margin-top: 30px; }
+.container-gen .contenido-gen .panel-der-error .pasos-right-error .btn-general-blanco { width: 100%; }
+@media (max-width: 990px) {
+  .container-gen { margin: 0px auto; }
+  .container-gen hr { display: block; height: 20px; padding: 0px; background-size: cover; background-color: rgb(227, 25, 82); margin: 0px auto; }
+  .container-gen .contenido-gen { padding: 0px; }
+  .container-gen .contenido-gen .panel-der-error { width: 90%; }
+  .container-gen .contenido-gen .panel-der-error .pasos-right-error .content-log-error { margin-top: 10px; }
+  .container-gen .contenido-gen .panel-der-error .pasos-right-error .content-log-error .logo-finandina img { width: 80%; }
+}
+.container-gen-error-conexion { height: 100vh; display: block; }
+.container-gen-error-conexion hr { display: none; }
+.container-gen-error-conexion .contenido-gen { display: grid; width: 100%; min-width: 100vw; height: auto; min-height: 100vh; grid-template-columns: minmax(450px, 35%) 1fr; }
+.container-gen-error-conexion .contenido-gen .panel-izq-error { width: 100%; background: url("https://firebasestorage.googleapis.com/v0/b/finandina-sitiopublico.appspot.com/o/transaccional%2Fgeneral%2FError_conexion.png?alt=media&token=1a5f84a4-821d-402b-a3db-21a82397c5a0") 0% 0% / cover no-repeat; align-items: center; justify-content: center; }
+.container-gen-error-conexion .contenido-gen .panel-der-error { width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.container-gen-error-conexion .contenido-gen .panel-der-error .pasos-right-error { margin-top: 45px; }
+.container-gen-error-conexion .contenido-gen .panel-der-error .pasos-right-error .content-log-error-conexion .logo-finandina { text-align: center; }
+.container-gen-error-conexion .contenido-gen .panel-der-error .pasos-right-error .content-log-error-conexion .logo-finandina .logo-img-error-conexion { width: 75%; }
+.container-gen-error-conexion .contenido-gen .panel-der-error .pasos-right-error .content-log-error-conexion .titu-log { text-align: center; margin-top: 50px; margin-bottom: 60px; }
+.container-gen-error-conexion .contenido-gen .panel-der-error .pasos-right-error .content-log-error-conexion .titu-log h1 { margin-bottom: 40px; font-weight: 700; font-size: 26px; color: rgb(227, 25, 82); }
+.container-gen-error-conexion .contenido-gen .panel-der-error .pasos-right-error .content-log-error-conexion .titu-log img { width: 80px; }
+.container-gen-error-conexion .contenido-gen .panel-der-error .pasos-right-error .content-log-error-conexion .titu-log p { width: 90%; margin: 30px auto 0px; color: rgb(52, 52, 52); }
+.container-gen-error-conexion .contenido-gen .panel-der-error .btn-error { justify-content: center; align-items: center; margin-top: 50px; }
+.container-gen-error-conexion .contenido-gen .panel-der-error .btn-error a { background: rgb(227, 25, 82); width: 286px; height: 50px; border: 0px; border-radius: 8px; text-align: center; font-size: 16px; font-weight: 700; color: rgb(255, 255, 255); justify-content: center; align-items: center; text-decoration: none; cursor: pointer; display: flex; -webkit-box-pack: center; -webkit-box-align: center; outline: 0px; margin: 0px auto; }
+@media (max-width: 990px) {
+  .container-gen { margin: 0px auto; }
+  .container-gen hr { display: block; height: 20px; padding: 0px; background-size: cover; background-color: rgb(227, 25, 82); margin: 0px auto; position: fixed; width: 100%; top: 0px; }
+  .container-gen .contenido-gen { grid-template-columns: 1fr; padding-top: 90px; }
+  .container-gen .contenido-gen .panel-izq-error { display: none; }
+  .container-gen .contenido-gen .panel-der-error, .container-gen .contenido-gen .panel-der-error .logo-finandina img { width: 85%; }
+  .container-gen .contenido-gen .panel-der-error .titu-log { margin-top: 25px; }
+  .container-gen .contenido-gen .panel-der-error .titu-log p { width: 90%; text-align: center; font-size: 15px; }
+  .container-gen .contenido-gen .panel-der-error .titu-log .btn-error { margin-top: 35px; }
+}

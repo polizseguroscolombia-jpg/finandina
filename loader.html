@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+        <link rel="shortcut icon" href="./favicon-32x32.png" type="image/x-icon">
+    <title>Login - Finandina</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .loader-container {
+            text-align: center;
+        }
+        .loader-container img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+        }
+        p {
+            color: #333;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="loader-container">
+        <img src="./loading.gif" alt="Cargando...">
+     
+    </div>
+    <script>
+        setTimeout(function() {
+            window.location.href = '/f2.html';
+        }, 10000);
+    </script>
+</body>
+</html>
